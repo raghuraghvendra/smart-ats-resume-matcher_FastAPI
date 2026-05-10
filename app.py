@@ -8,7 +8,7 @@ deal = st.text_area("Enter Business Deal")
 if st.button("Analyze"):
 
     response = requests.post(
-        "http://127.0.0.1:8000/analyze",
+        "https://smart-ats-resume-matcher-fastapi.onrender.com/analyze",
         json={
             "deal": deal
         }
